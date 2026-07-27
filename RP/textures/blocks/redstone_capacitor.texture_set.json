@@ -1,0 +1,7 @@
+{
+	"format_version": "1.21.30",
+	"minecraft:texture_set": {
+		"color": "redstone_capacitor",
+		"metalness_emissive_roughness_subsurface": "redstone_capacitor_mers"
+	}
+}
