@@ -13,6 +13,7 @@
       "minecraft:icon": "vc_redstone_link",
       "minecraft:display_name": {
         "value": "tile.vc:redstone_link_transmitter.name"
+        //"value": "§r%tile.vc:redstone_link_transmitter.name\n§t%tile.redstone_link.tooltip\n§m%tile.redstone.tag.conductor"
       },
       "minecraft:block_placer": {
         "block": "vc:redstone_link_transmitter",

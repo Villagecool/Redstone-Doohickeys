@@ -1,5 +1,5 @@
 {
-	"format_version": "1.26.0",
+	"format_version": "1.26.60",
 	"minecraft:block": {
 		"description": {
 			"identifier": "vc:redstone_link_reciever",
@@ -19,7 +19,9 @@
 			}
 		},
 		"components": {
-			"tag:minecraft:is_pickaxe_item_destructible": {},
+			"minecraft:tags": [
+				"minecraft:is_pickaxe_item_destructible"
+			],
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 4
 			},
@@ -27,7 +29,10 @@
 				"explosion_resistance": 0
 			},
 			"minecraft:movable": {
-				"movement_type": "popped"
+				"movement_type": "push_pull"
+			},
+			"minecraft:block_entity": {
+				"dynamic_properties": true
 			},
 			"minecraft:light_dampening": 0,
 			"minecraft:geometry": "geometry.redstone_link",
@@ -49,7 +54,7 @@
 				},
 				"glow": {
 					"texture": "vc_redstone_link",
-					"ambient_occlusion": false,
+					"ambient_occlusion": 0,
 					"face_dimming": false,
 					"render_method": "alpha_test_single_sided"
 				}
@@ -63,10 +68,9 @@
 					}
 				]
 			},
-			"minecraft:collision_box": {
-				"origin": [ -6, 2, 5 ],
-				"size": [ 12, 12, 3 ]
-			},
+			"minecraft:collision_box": [
+				{ "origin": [ -6, 2, 5 ], "size": [ 12, 12, 3 ] }
+			],
 			"minecraft:selection_box": {
 				"origin": [ -6, 2, 5 ],
 				"size": [ 12, 12, 3 ]
@@ -215,10 +219,9 @@
 				"condition": "query.block_state('minecraft:block_face') == 'up'",
 				"components": {
 					"minecraft:geometry": "geometry.redstone_link_floor",
-					"minecraft:collision_box": {
-						"origin": [ -6, 0, -6 ],
-						"size": [ 12, 3, 12 ]
-					},
+					"minecraft:collision_box": [
+						{ "origin": [ -6, 0, -6 ], "size": [ 12, 3, 12 ] }
+					],
 					"minecraft:selection_box": {
 						"origin": [ -6, 0, -6 ],
 						"size": [ 12, 3, 12 ]
@@ -236,10 +239,9 @@
 				"condition": "query.block_state('minecraft:block_face') == 'down'",
 				"components": {
 					"minecraft:geometry": "geometry.redstone_link_floor",
-					"minecraft:collision_box": {
-						"origin": [ -6, 0, -6 ],
-						"size": [ 12, 3, 12 ]
-					},
+					"minecraft:collision_box": [
+						{ "origin": [ -6, 0, -6 ],"size": [ 12, 3, 12 ] }
+					],
 					"minecraft:selection_box": {
 						"origin": [ -6, 0, -6 ],
 						"size": [ 12, 3, 12 ]

@@ -17,6 +17,7 @@
 			"minecraft:destructible_by_explosion": {
 				"explosion_resistance": 0.3
 			},
+      		//"minecraft:display_name": "§r%tile.vc:dimmable_redstone_lamp.name\n§m%tile.redstone.tag.powered",
 			"minecraft:light_dampening": 15,
 			"minecraft:geometry": "minecraft:geometry.full_block",
 			"minecraft:redstone_consumer": {

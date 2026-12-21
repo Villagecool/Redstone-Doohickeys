@@ -2,6 +2,9 @@
 	"resource_pack_name": "Wireless Redstone",
 	"texture_name": "atlas.items",
 	"texture_data": {
+		"vc_charged_redstone_air": {
+			"textures": "textures/blocks/charged_redstone_air"
+		},
 		"vc_graduated_lever": {
 			"textures": "textures/items/graduated_lever"
 		},

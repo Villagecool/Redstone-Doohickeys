@@ -1,0 +1,115 @@
+{
+	"format_version": "1.21.130",
+	"minecraft:block": {
+		"description": {
+			"identifier": "vc:redstone_charged_air",
+			"menu_category": {
+				"category": "none"
+			},
+			"states": {
+				"vc:strength": [15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0]
+			}
+		},
+		"components": {
+			"tag:non_solid": {},
+			"minecraft:destructible_by_mining": false,
+			"minecraft:light_dampening": 0,
+			"minecraft:geometry": "geometry.none",
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{
+						"can_contain_liquid": true,
+						"liquid_type": "water",
+						"on_liquid_touches": "no_reaction"
+					}
+				]
+			},
+			"vc:barrier_style" : {
+				"particle": "vc:redstone_charged_air"
+			},
+			"vc:graduated_lever": {
+				"require_creative": true
+			},
+			"minecraft:tick": {
+				"interval_range": [18,18],
+				"looping": true
+			},
+			"minecraft:redstone_producer": {
+				"power": 15
+			},
+			"minecraft:collision_box": false,
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "barrier",
+					"render_method": "alpha_test"
+				}
+			}
+		},
+		"permutations": [
+			{
+				"condition": "query.block_state('vc:strength') == 15",
+				"components": { "minecraft:redstone_producer": { "power": 15 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 14",
+				"components": { "minecraft:redstone_producer": { "power": 14 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 13",
+				"components": { "minecraft:redstone_producer": { "power": 13 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 12",
+				"components": { "minecraft:redstone_producer": { "power": 12 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 11",
+				"components": { "minecraft:redstone_producer": { "power": 11 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 10",
+				"components": { "minecraft:redstone_producer": { "power": 10 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 9",
+				"components": { "minecraft:redstone_producer": { "power": 9 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 8",
+				"components": { "minecraft:redstone_producer": { "power": 8 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 7",
+				"components": { "minecraft:redstone_producer": { "power": 7 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 6",
+				"components": { "minecraft:redstone_producer": { "power": 6 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 5",
+				"components": { "minecraft:redstone_producer": { "power": 5 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 4",
+				"components": { "minecraft:redstone_producer": { "power": 4 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 3",
+				"components": { "minecraft:redstone_producer": { "power": 3 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 2",
+				"components": { "minecraft:redstone_producer": { "power": 2 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 1",
+				"components": { "minecraft:redstone_producer": { "power": 1 }}
+			},
+			{
+				"condition": "query.block_state('vc:strength') == 0",
+				"components": { "minecraft:redstone_producer": { "power": 1 }}
+			}
+		]
+	}
+}

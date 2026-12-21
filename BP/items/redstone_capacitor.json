@@ -13,6 +13,7 @@
       "minecraft:icon": "vc_redstone_capacitor",
       "minecraft:display_name": {
         "value": "tile.vc:redstone_capacitor.name"
+        //"value": "§r%tile.vc:redstone_capacitor.name\n§t%tile.redstone_capacitor.tooltip\n§m%tile.redstone.tag.conductor"
       },
       "minecraft:block_placer": {
         "block": "vc:redstone_capacitor",

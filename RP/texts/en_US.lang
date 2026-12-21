@@ -9,3 +9,7 @@ tile.vc:redstone_link_reciever.name=Redstone Link
 tile.vc:graduated_lever.name=Graduated Lever
 tile.vc:dimmable_redstone_lamp.name=Dimmable Redstone Lamp
 tile.vc:redstone_capacitor.name=Redstone Capacitor
+
+tile.redstone_link.tooltip=Transmits redstone signals
+tile.redstone_capacitor.tooltip=Stores and releases enegry
+tile.vc:redstone_charged_air.name=Redstone Charged Air
